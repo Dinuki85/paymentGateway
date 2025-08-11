@@ -16,7 +16,7 @@ import java.util.Map;
 @RequestMapping("/api/payments")
 public class PaymentController {
 
-    @PostMapping("/create-checkout-sessio")
+    @PostMapping("/create-checkout-session")
     public Map<String,Object> createCheckoutSession() throws StripeException {
         SessionCreateParams params = SessionCreateParams.builder()
                 .addPaymentMethodType(SessionCreateParams.PaymentMethodType.CARD)
